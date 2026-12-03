@@ -10,6 +10,8 @@ Use [Phoenixd](https://phoenix.acinq.co/server) as the Lightning backend for [Ap
 
 Implements Aperture's `mint.Challenger` and `auth.InvoiceChecker` interfaces against Phoenixd's REST API. Drop-in replacement for LND with `strictVerify=false` (Aperture's default).
 
+**Needs:** Go 1.24+, an Aperture L402 proxy and a Phoenixd server reachable over REST on your LAN or the internet. Lightning via Phoenixd. No LND, no Nostr, no account.
+
 ## Quick start
 
 ```bash

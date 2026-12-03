@@ -5,6 +5,8 @@
 > aperture-phoenixd is a Go library that replaces LND with Phoenixd, a
 > lightweight Lightning node from ACINQ.
 
+Needs: Go 1.24+, an Aperture L402 proxy and a Phoenixd server reachable over REST on your LAN or the internet. Lightning via Phoenixd. No LND, no Nostr, no account.
+
 Implements Aperture's `mint.Challenger` and `auth.InvoiceChecker` interfaces
 against Phoenixd's REST API. Drop-in replacement with zero Aperture or LND
 dependencies — uses plain Go types (`[32]byte` for payment hashes) that are
